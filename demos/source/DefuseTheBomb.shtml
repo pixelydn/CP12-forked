@@ -6,15 +6,15 @@
 				
 				if (wireNum == 1) {			// defusing wire
 					//OUTPUT: replace #bombImageID with image of defused bomb
-					document.getElementById("bombImageID").src	= "http://drapak.ca/cpg/img/defusedBomb.png";
+					document.getElementById("bombImageID").src	= "../../assets/defusedBomb.png";
 
 				} else if (wireNum == 2) {	// exploding wire
 					//OUTPUT: replace #bombImageID with image of exploded bomb
-					document.getElementById("bombImageID").src	= "http://drapak.ca/cpg/img/explodedBomb.png";
+					document.getElementById("bombImageID").src	= "../../assets/explodedBomb.png";
 
 				} else if ((wireNum == 3) || (wireNum == 4)) {	// do nothing wire (NOTE: "||" means "or")
 					//OUTPUT: replace #bombImageID with image of still ticking bomb
-					document.getElementById("bombImageID").src	= "http://drapak.ca/cpg/img/stillActiveBomb.png";
+					document.getElementById("bombImageID").src	= "../../assets/stillActiveBomb.png";
 					
 				} else {					// no valid wire chosen
 					//OUTPUT: display additional instructions
